@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html>
+<head></head><title>CivicConnect</title>
+<link rel="Stylesheet"
+href="style.css"
+</head>
+<body>
+<h1>CivicConnect</h1>
+<p> Area Problem</p>
+<input id="name" placeholder="Your Name">
+<input id="area" placeholder="Area">
+<select id="problem">
+<option>Road Problem</option>
+<option>Water Problem</option>
+<option>Street Light</option>
+<option>Garbage</option>
+</select>
+<br><br>
+<button onclick="submitComplaint()">Submit Complaint</button>
+
+<input id="cid" placeholder="Complaint ID">
+<select id="cstatus"><option>Pending</option><option>In Progress</option><option>Resolved</option></select>
+
+<br><br>
+
+<br><br>
+
+<button onclick="window.location='/list'">View Complaints</button>
+<button onclick="updateStatus()">Update Status</button>
+<br><br>
+<script src="script.js"></script>
+</body>
+</html>
